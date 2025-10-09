@@ -16,12 +16,12 @@ void my_mergesort(int left, int right){
 }
 
 /* this function will be called by the testing program. */
-void * parallel_mergesort(void *arg){
+void* parallel_mergesort(void *arg){
 		return NULL;
 }
 
 /* we build the argument for the parallel_mergesort function. */
-struct argument * buildArgs(int left, int right, int level){
+struct argument* buildArgs(int left, int right, int level){
 		return NULL;
 }
 

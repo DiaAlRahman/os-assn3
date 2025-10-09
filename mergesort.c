@@ -8,6 +8,8 @@
 #include <pthread.h>
 #include "mergesort.h"
 
+int MIN_SIZE = 1e6;
+
 /* this function will be called by mergesort() and also by parallel_mergesort(). */
 void merge(int leftstart, int leftend, int rightstart, int rightend)
 {
@@ -59,7 +61,7 @@ void *parallel_mergesort(void *arg)
 
 	int m = l + (r - l) / 2;
 
-	if (level < cutoff)
+	if (level < cutoff && (r - l + 1) >= MIN_SIZE)
 	{
 		pthread_t th[2];
 		struct argument *args[2] = {buildArgs(l, m, level + 1), buildArgs(m + 1, r, level + 1)};

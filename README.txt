@@ -1,9 +1,12 @@
-README.template
+README.txt
 
 ## Project Number/Title 
 
-* Authors: Your Name, and your group members’ names
-* Group name: Your Group Name
+* Authors: 
+Preethi Jeny - A1886777
+Dia Al Rahman - A1882857
+
+* Group name: The Punctual Group
 
 ## Overview
 
